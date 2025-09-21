@@ -40,10 +40,11 @@ Am Ende ist der Raspberry Pi so konfiguriert, dass er beim Booten automatisch in
 
 ---
 
-## Nutzung
+## Installation
 
-Script ausführbar machen und starten:
+Script herunterladen, ausführbar machen und mit sudo-Rechten starten:
 
 ```bash
+curl -o kiosksetup.sh https://raw.githubusercontent.com/Homwer/RaspberryPi_Kiosk_Mode/refs/heads/main/kiosk_setup.sh
 chmod +x kiosksetup.sh
 sudo ./kiosksetup.sh
