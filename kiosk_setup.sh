@@ -114,7 +114,7 @@ EOF
 sed -i "s|__KIOSK_URL_PLACEHOLDER__|${KIOSK_URL}|g" /etc/xdg/openbox/autostart
 systemctl enable lightdm
 systemctl set-default graphical.target
-service ligthdm start
+systemctl restart lightdm
 # ── Abschlussinfo ──────────────────────────────────────────────────────────────
 echo
 echo "Kiosk-Setup (minimal) abgeschlossen:"
